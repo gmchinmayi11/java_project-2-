@@ -6,3 +6,15 @@ coverage/
 *.log
 .env*
 !.env.example
+# Google AI Studio / React web-app leftovers
+.gradle/
+.env.example
+index.html
+metadata.json
+package.json
+tsconfig.json
+vite.config.ts
+bun.lock
+src/App.tsx
+src/index.css
+src/main.tsx
